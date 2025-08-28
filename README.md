@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @J0MSNGRpL2k24
 - 👀 I’m interested in software development
-- 🌱 I’m currently learning data structures, Object oriented, and another things that related to software engineering
+- 🌱 I’m currently learning Web Programming, UI/UX, and Mobile Programming
 - 💞️ I’m looking to collaborate on ... idkk??
 - 📫 How to reach me ...  discord = 23_x3
 - 😄 Pronouns: ... Joe
