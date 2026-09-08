@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @J0MSNGRpL2k24
 - 👀 I’m interested in software development
-- 🌱 I’m currently learning Web Development, Django and maybe a little bit of php and Go-lang I guess
+- 🌱 I’m currently learning Web Development,and go lang for sure
 - 💞️ I’m looking to collaborate on ... idkk??
 - 📫 How to reach me ...  discord = 23_x3
 - 😄 Pronouns: ... Joe
