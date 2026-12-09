@@ -2,7 +2,6 @@
 - 💻 **Core Tech Stack:** C# (.NET Framework), JavaScript/TypeScript (React, Node.js, Express.js), Python, and **WordPress**
 - 🌱 **Currently Exploring:** Backend engineering with **Go**, **Agile (Scrum)**, and **Extreme Programming (XP)** practices—especially **Test-Driven Development (TDD)**
 - 🛠️ **Notable Builds & Experience:**
-  - Contributed to the **ITS web interface migration project**, developing and customizing layouts with **WordPress**
   - Built desktop game applications from scratch using **C# & .NET**
   - Developed a modified **Pacman** game and pathfinding simulations in **Python** implementing **Breadth-First Search (BFS)**
   - Shipped full-stack web applications using **React**, **TypeScript**, and **Express.js**
