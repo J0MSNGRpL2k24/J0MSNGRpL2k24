@@ -1,10 +1,14 @@
-- 👋 Hi, I’m @J0MSNGRpL2k24
-- 👀 I’m interested in software development
-- 🌱 I’m currently learning Web Development,and go lang for sure
-- 💞️ I’m looking to collaborate on ... idkk??
-- 📫 How to reach me ...  discord = 23_x3
-- 😄 Pronouns: ... Joe
-- ⚡ Fun fact: ... i dont like seafood
+- 👋 Hi, I’m **Jovan Oberto Mishael Sinaga** (`@J0MSNGRpL2k24`) — a 5th-semester Software Engineering student at ITS
+- 💻 **Core Tech Stack:** C# (.NET Framework), JavaScript/TypeScript (React, Node.js, Express.js), and Python
+- 🌱 **Currently Exploring:** Backend engineering with **Go**, **Agile (Scrum)**, and **Extreme Programming (XP)** practices—especially **Test-Driven Development (TDD)**
+- 🛠️ **Notable Builds:**
+  - Built desktop game applications from scratch using **C# & .NET**
+  - Developed a modified **Pacman** game and pathfinding simulations in **Python** implementing **Breadth-First Search (BFS)**
+  - Shipped full-stack web applications using **React**, **TypeScript**, and **Express.js**
+- 💞️ **Looking to Collaborate On:** Backend APIs (Go / .NET / Express), full-stack web projects, or software engineering teams practicing Agile & TDD
+- 📫 **How to Reach Me:** Discord (`23_x3`) • [LinkedIn](https://linkedin.com/in/your-username) • `your.email@example.com`
+- 😄 **Pronouns:** He/Him (Joe)
+- ⚡ **Fun Fact:** I don't like seafood
 
 <!---
 J0MSNGRpL2k24/J0MSNGRpL2k24 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
