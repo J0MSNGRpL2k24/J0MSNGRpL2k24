@@ -7,7 +7,7 @@
   - Developed a modified **Pacman** game and pathfinding simulations in **Python** implementing **Breadth-First Search (BFS)**
   - Shipped full-stack web applications using **React**, **TypeScript**, and **Express.js**
 - 💞️ **Looking to Collaborate On:** Backend APIs (Go / .NET / Express), full-stack web projects, WordPress web solutions, or software engineering teams practicing Agile & TDD
-- 📫 **How to Reach Me:** Discord (`23_x3`) • [LinkedIn](https://linkedin.com/in/your-username) • `your.email@example.com`
+- 📫 **How to Reach Me:** Discord (`23_x3`) 
 - 😄 **Pronouns:** He/Him (Joe)
 - ⚡ **Fun Fact:** I don't like seafood
 
