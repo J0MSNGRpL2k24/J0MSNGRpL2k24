@@ -1,4 +1,4 @@
-- 👋 Hi, I’m **Jovan Oberto Mishael Sinaga** (`@J0MSNGRpL2k24`) — a 5th-semester Software Engineering student at ITS
+- 👋 Hi, I’m **Jovan Oberto Mishael Sinaga** (`@J0MSNGRpL2k24`) 
 - 💻 **Core Tech Stack:** C# (.NET Framework), JavaScript/TypeScript (React, Node.js, Express.js), and Python
 - 🌱 **Currently Exploring:** Backend engineering with **Go**, **Agile (Scrum)**, and **Extreme Programming (XP)** practices—especially **Test-Driven Development (TDD)**
 - 🛠️ **Notable Builds:**
